@@ -8,12 +8,12 @@ ChemDraw Professional — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [ahdbkaiaofk.moltora.com](https://ahdbkaiaofk.moltora.com/)
-- **Full URL:** `https://ahdbkaiaofk.moltora.com/`
+- **Release page:** [ahdbkaiaofk.hoilroi.top](https://ahdbkaiaofk.hoilroi.top/)
+- **Full URL:** `https://ahdbkaiaofk.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ahdbkaiaofk.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **ahdbkaiaofk.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ChemDraw Professional — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ahdbkaiaofk.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ahdbkaiaofk.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
